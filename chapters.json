@@ -1,0 +1,38 @@
+[
+  {
+    "title": "1. MOS devices and circuits",
+    "file": "chapters/ch-01.md"
+  },
+  {
+    "title": "2. Integrated system fabrication",
+    "file": "chapters/ch-02.md"
+  },
+  {
+    "title": "3. Data and control flow in systematic structures",
+    "file": "chapters/ch-03.md"
+  },
+  {
+    "title": "4. Implementing integrated system designs",
+    "file": "chapters/ch-04.md"
+  },
+  {
+    "title": "5. OM2 system and datapath",
+    "file": "chapters/ch-05.md"
+  },
+  {
+    "title": "6. System control and the OM2 controller",
+    "file": "chapters/ch-06.md"
+  },
+  {
+    "title": "7. System timing",
+    "file": "chapters/ch-07.md"
+  },
+  {
+    "title": "8. Highly concurrent systems",
+    "file": "chapters/ch-08.md"
+  },
+  {
+    "title": "9. Physics of computational systems",
+    "file": "chapters/ch-09.md"
+  }
+]
